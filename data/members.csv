@@ -57,13 +57,13 @@ House,TMP1,Thomas M. Petrolati,Democrat,7th Hampden,no,186,191,2940,1,house/memb
 House,P_A1,Paul Adams,Republican,17th Essex,no,187,187,373,0,house/members/P_A1.html
 House,MDB1,Michael D. Brady,Democrat,9th Plymouth,no,186,189,1563,0,house/members/MDB1.html
 House,PAH1,Patricia A. Haddad,Democrat,5th Bristol,no,186,193,3429,0,house/members/PAH1.html
-House,WSP1,William Smitty Pignatelli,Democrat,4th Berkshire,no,186,193,3429,8,house/members/WSP1.html
+House,WSP1,William Smitty Pignatelli,Democrat,3rd Berkshire,no,186,193,3429,8,house/members/WSP1.html
 House,FJB1,F. Jay Barrows,Republican,1st Bristol,no,186,193,3429,0,house/members/FJB1.html
 House,P_B1,Paul Brodeur,Democrat,32nd Middlesex,no,187,191,2085,38,house/members/P_B1.html
 House,J_H1,Jonathan Hecht,Democrat,29th Middlesex,no,186,191,2940,418,house/members/J_H1.html
 House,D_P1,Denise Provost,Democrat,27th Middlesex,no,186,191,2940,1,house/members/D_P1.html
 House,R_B1,Richard Bastien,Republican,2nd Worcester,no,187,187,373,0,house/members/R_B1.html
-House,WNB1,William N. Brownsberger,,24th Middlesex,no,186,187,696,0,house/members/WNB1.html
+House,WNB1,William N. Brownsberger,Democrat,24th Middlesex,no,186,187,696,0,house/members/WNB1.html
 House,CTH1,Carlos Henriquez,Democrat,5th Suffolk,no,187,188,663,0,house/members/CTH1.html
 House,AJP1,"Angelo J. Puppolo, Jr.",Democrat,12th Hampden,yes,186,194,3665,37,house/members/AJP1.html
 House,MAB1,Matthew A. Beaton,Republican,11th Worcester,no,187,188,878,25,house/members/MAB1.html
@@ -162,7 +162,7 @@ House,DHW1,Donald H. Wong,Republican,9th Essex,yes,187,194,3154,149,house/member
 House,PJD2,Peter J. Durant,Republican,6th Worcester,no,187,193,2708,31,house/members/PJD2.html
 House,JJL2,"John J. Lawn, Jr.",Democrat,10th Middlesex,yes,187,194,3077,167,house/members/JJL2.html
 House,KMO1,Keiko M. Orrall,Republican,12th Bristol,no,187,190,1838,2,house/members/KMO1.html
-House,TFB1,Tricia Farley-Bouvier,Democrat,3rd Berkshire,yes,187,194,3015,374,house/members/TFB1.html
+House,TFB1,Tricia Farley-Bouvier,Democrat,2nd Berkshire,yes,187,194,3015,374,house/members/TFB1.html
 House,A_V1,Aaron Vega,Democrat,5th Hampden,no,188,191,2056,206,house/members/A_V1.html
 House,FAM1,Frank A. Moran,Democrat,17th Essex,yes,188,194,2781,96,house/members/FAM1.html
 House,JDZ1,Jonathan D. Zlotnik,Democrat,2nd Worcester,yes,188,194,2781,224,house/members/JDZ1.html
@@ -198,7 +198,7 @@ House,CLG1,Carmine L. Gentile,Democrat,13th Middlesex,yes,189,194,2276,493,house
 House,KDC1,Kate D. Campanale,Republican,17th Worcester,no,189,190,1077,0,house/members/KDC1.html
 House,C_G1,Carlos Gonzalez,Democrat,10th Hampden,yes,189,194,2276,0,house/members/C_G1.html
 House,DFD1,David F. DeCoste,Republican,5th Plymouth,yes,189,194,2276,525,house/members/DFD1.html
-House,BPC1,Brendan P. Crighton,Democrat,11th Essex,no,189,190,869,0,house/members/BPC1.html
+House,BPC1,Brendan P. Crighton,Democrat,Third Essex,no,189,190,869,0,house/members/BPC1.html
 House,JMK1,James M. Kelcourse,Republican,1st Essex,no,189,192,1756,0,house/members/JMK1.html
 House,MSD1,Michael S. Day,Democrat,31st Middlesex,yes,189,194,2276,80,house/members/MSD1.html
 House,JDM1,Joseph D. McKenna,Republican,18th Worcester,yes,189,194,2276,178,house/members/JDM1.html
@@ -377,10 +377,10 @@ Senate,HLC0,Harriette L. Chandler,Democrat,First Worcester,no,186,192,2933,1,sen
 Senate,MWM0,Michael W. Morrissey,,Norfolk and Plymouth,no,186,186,180,0,senate/members/MWM0.html
 Senate,SCD0,Sonia Chang-Díaz,Democrat,Second Suffolk,no,186,192,2933,679,senate/members/SCD0.html
 Senate,T_M0,Therese Murray,Democrat,Plymouth and Barnstable,no,186,188,197,0,senate/members/T_M0.html
-Senate,CSC0,Cynthia S. Creem,Democrat,First Middlesex and Norfolk,yes,186,194,3420,83,senate/members/CSC0.html
+Senate,CSC0,Cynthia S. Creem,Democrat,Norfolk and Middlesex,yes,186,194,3420,83,senate/members/CSC0.html
 Senate,ROL0,Robert A. O'Leary,,Cape and Islands,no,186,186,180,0,senate/members/ROL0.html
 Senate,KJD0,Kenneth J. Donnelly,Democrat,Fourth Middlesex,no,186,190,1642,173,senate/members/KJD0.html
-Senate,MRP0,Marc R. Pacheco,Democrat,First Plymouth and Bristol,no,186,193,3184,85,senate/members/MRP0.html
+Senate,MRP0,Marc R. Pacheco,Democrat,Third Bristol and Plymouth,no,186,193,3184,85,senate/members/MRP0.html
 Senate,BBD0,Benjamin B. Downing,Democrat,"Berkshire, Hampshire, Franklin and Hampden",no,186,189,1635,211,senate/members/BBD0.html
 Senate,SCP0,Steven C. Panagiotakos,,First Middlesex,no,186,186,180,0,senate/members/SCP0.html
 Senate,JBE0,James B. Eldridge,Democrat,Middlesex and Worcester,yes,186,194,3421,1082,senate/members/JBE0.html
@@ -388,7 +388,7 @@ Senate,AWP0,Anthony W. Petruccelli,Democrat,First Suffolk and Middlesex,no,186,1
 Senate,SCF0,Susan C. Fargo,Democrat,Third Middlesex,no,186,187,478,0,senate/members/SCF0.html
 Senate,SCR0,Stanley C. Rosenberg,Democrat,"Hampshire, Franklin and Worcester",no,186,190,1412,0,senate/members/SCR0.html
 Senate,JLF0,Jennifer L. Flanagan,Democrat,Worcester and Middlesex,no,186,190,1710,98,senate/members/JLF0.html
-Senate,KES0,Karen E. Spilka,Democrat,Second Middlesex and Norfolk,yes,186,194,2490,317,senate/members/KES0.html
+Senate,KES0,Karen E. Spilka,Democrat,Middlesex and Norfolk,yes,186,194,2490,317,senate/members/KES0.html
 Senate,JAH0,John A. Hart,Democrat,First Suffolk,no,186,188,487,0,senate/members/JAH0.html
 Senate,BET0,Bruce E. Tarr,Republican,First Essex and Middlesex,yes,186,194,3421,527,senate/members/BET0.html
 Senate,RLH0,Robert L. Hedlund,Republican,Plymouth and Norfolk,no,186,189,1172,113,senate/members/RLH0.html
@@ -407,7 +407,7 @@ Senate,RJR0,Richard J. Ross,Republican,"Norfolk, Bristol and Middlesex",no,186,1
 Senate,SND0,Sal N. DiDomenico,Democrat,Middlesex and Suffolk,yes,186,194,3265,659,senate/members/SND0.html
 Senate,SPB0,Scott P. Brown,,"Norfolk, Bristol and Middlesex",no,186,186,153,0,senate/members/SPB0.html
 Senate,MJB0,Michael J. Barrett,Democrat,Third Middlesex,yes,188,194,2942,581,senate/members/MJB0.html
-Senate,WNB0,William N. Brownsberger,Democrat,Second Suffolk and Middlesex,yes,188,194,2943,606,senate/members/WNB0.html
+Senate,WNB0,William N. Brownsberger,Democrat,Suffolk and Middlesex,yes,188,194,2943,606,senate/members/WNB0.html
 Senate,JBL0,Joan B.  Lovely,Democrat,Second Essex,yes,188,194,2943,811,senate/members/JBL0.html
 Senate,KMC0,Katherine M. Clark,Democrat,Fifth Middlesex,no,187,188,526,0,senate/members/KMC0.html
 Senate,KAO0,Kathleen O'Connor Ives,Democrat,First Essex,no,188,190,1726,435,senate/members/KAO0.html
@@ -424,14 +424,14 @@ Senate,jml0,Jason M. Lewis,Democrat,Fifth Middlesex,yes,188,194,2661,909,senate/
 Senate,EPL0,Eric P. Lesser,Democrat,First Hampden and Hampshire,no,189,192,1971,201,senate/members/EPL0.html
 Senate,BAL0,Barbara A. L'Italien,Democrat,Second Essex and Middlesex,no,189,190,1242,56,senate/members/BAL0.html
 Senate,VMD0,Viriato M. deMacedo,Republican,Plymouth and Barnstable,no,189,191,1384,400,senate/members/VMD0.html
-Senate,RCF0,Ryan C. Fattman,Republican,Worcester and Norfolk,yes,189,194,2459,713,senate/members/RCF0.html
-Senate,AMG0,Anne M. Gobi,Democrat,"Worcester, Hampden, Hampshire and Middlesex",no,189,193,2019,222,senate/members/AMG0.html
-Senate,MDB0,Michael D. Brady,Democrat,Second Plymouth and Bristol,yes,189,194,2263,772,senate/members/MDB0.html
+Senate,RCF0,Ryan C. Fattman,Republican,Worcester and Hampden,yes,189,194,2459,713,senate/members/RCF0.html
+Senate,AMG0,Anne M. Gobi,Democrat,Worcester and Hampshire,no,189,193,2019,222,senate/members/AMG0.html
+Senate,MDB0,Michael D. Brady,Democrat,Second Plymouth and Norfolk,yes,189,194,2263,772,senate/members/MDB0.html
 Senate,JAB0,Joseph A. Boncore,Democrat,First Suffolk and Middlesex,no,189,192,1489,112,senate/members/JAB0.html
-Senate,PMO,Patrick O'Connor,Republican,Plymouth and Norfolk,yes,189,194,2164,969,senate/members/PMO.html
+Senate,PMO,Patrick O'Connor,Republican,First Plymouth and Norfolk,yes,189,194,2164,969,senate/members/PMO.html
 Senate,JAC0,Julian Cyr,Democrat,Cape and Islands,yes,190,194,1786,533,senate/members/JAC0.html
 Senate,AGH0,Adam G. Hinds,Democrat,"Berkshire, Hampshire, Franklin and Hampden",no,190,192,1298,284,senate/members/AGH0.html
-Senate,WFT0,Walter F. Timilty,Democrat,"Norfolk, Bristol and Plymouth",no,190,193,1549,26,senate/members/WFT0.html
+Senate,WFT0,Walter F. Timilty,Democrat,"Norfolk, Plymouth and Bristol",no,190,193,1549,26,senate/members/WFT0.html
 Senate,CFF0,Cindy F. Friedman,Democrat,Fourth Middlesex,yes,190,194,1721,456,senate/members/CFF0.html
 Senate,PRF0,Paul R. Feeney,Democrat,Bristol and Norfolk,yes,190,194,1557,656,senate/members/PRF0.html
 Senate,DAT0,Dean A. Tran,Republican,Worcester and Middlesex,no,190,191,727,69,senate/members/DAT0.html
@@ -439,13 +439,13 @@ Senate,BPC0,Brendan P. Crighton,Democrat,Third Essex,yes,190,194,1461,369,senate
 Senate,N_C0,Nick Collins,Democrat,First Suffolk,yes,190,194,1413,423,senate/members/N_C0.html
 Senate,EDJ0,Edward J. Kennedy,Democrat,First Middlesex,no,191,194,1050,70,senate/members/EDJ0.html
 Senate,JMC0,Joanne M. Comerford,Democrat,"Hampshire, Franklin and Worcester",yes,191,194,1217,202,senate/members/JMC0.html
-Senate,RLR0,Rebecca L. Rausch,Democrat,"Norfolk, Bristol and Middlesex",yes,191,194,1217,653,senate/members/RLR0.html
+Senate,RLR0,Rebecca L. Rausch,Democrat,"Norfolk, Worcester and Middlesex",yes,191,194,1217,653,senate/members/RLR0.html
 Senate,D_D0,Diana DiZoglio,Democrat,First Essex,no,191,192,728,114,senate/members/D_D0.html
 Senate,SLM0,Susan L. Moran,Democrat,Plymouth and Barnstable,no,191,193,804,0,senate/members/SLM0.html
-Senate,JCV0,John C. Velis,Democrat,Second Hampden and Hampshire,yes,191,194,1041,487,senate/members/JCV0.html
+Senate,JCV0,John C. Velis,Democrat,Hampden and Hampshire,yes,191,194,1041,487,senate/members/JCV0.html
 Senate,A_G0,Adam Gomez,Democrat,Hampden,yes,192,194,746,345,senate/members/A_G0.html
 Senate,JJC0,John J. Cronin,Democrat,Worcester and Middlesex,yes,192,194,746,571,senate/members/JJC0.html
-Senate,LME0,Lydia Edwards,Democrat,First Suffolk and Middlesex,yes,192,194,632,645,senate/members/LME0.html
+Senate,LME0,Lydia Edwards,Democrat,Third Suffolk,yes,192,194,632,645,senate/members/LME0.html
 Senate,RKK0,Robyn K. Kennedy,Democrat,First Worcester,yes,193,194,488,396,senate/members/RKK0.html
 Senate,PWM0,Paul W. Mark,Democrat,"Berkshire, Hampden, Franklin and Hampshire",yes,193,194,488,240,senate/members/PWM0.html
 Senate,JRO0,Jacob R. Oliveira,Democrat,"Hampden, Hampshire and Worcester",yes,193,194,488,598,senate/members/JRO0.html
